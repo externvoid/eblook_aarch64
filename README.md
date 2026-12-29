@@ -7,6 +7,11 @@ eb.confに記載あり。
 Makefileは./configure --with-eb-conf=FILE eb.conf file is FILE [SYSCONFDIR/eb.conf]
 で生成。see. configure script, README
 
+オリジナルは
+http://openlab.ring.gr.jp/edict/
+から辿れる(note: iso2022-jp)
+http://openlab.ring.gr.jp/edict/eblook/
+
 ### Mon Dec 14 18:03:59 JST 2026
 File Encoding
 $vi -c":e ++enc=iso2022-jp" README
